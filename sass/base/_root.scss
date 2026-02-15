@@ -1,0 +1,8 @@
+@use '../abstracts' as *;
+
+:root {
+    --swiper-navigation-size: 44px;
+    --swiper-theme-color: #{$color-swiper-theme};
+
+
+}

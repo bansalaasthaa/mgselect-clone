@@ -1,0 +1,138 @@
+@use '../abstracts' as *;
+
+.welcome {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    background-color: $color-white;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 40px 0 0;
+
+    &__header {
+        text-align: center;
+        margin-top: 0.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    &__title {
+        font-family: $font-primary;
+        font-size: 14px;
+        font-weight: 500;
+        color: $color-black;
+        text-transform: uppercase;
+        letter-spacing: 4px;
+        margin-bottom: 12px;
+    }
+
+    &__logo {
+        width: 170px;
+        margin: 0 auto;
+    }
+
+    &__logo-img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    &__text-container {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        width: 100%;
+        text-align: center;
+        padding: 0;
+    }
+
+    &__slide {
+        position: absolute;
+        top: 50%;
+        left: 0;
+        transform: translateY(-50%);
+        width: 100%;
+        height: auto;
+        padding: 0 5%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+
+        &--active {
+            opacity: 1;
+        }
+    }
+
+    &__heading {
+        font-family: $font-title;
+        font-size: 52px;
+        font-weight: 312;
+        color: $color-black;
+        line-height: 1.2;
+        margin-bottom: 30px;
+        letter-spacing: -1.5px;
+    }
+
+    &__text {
+        font-family: 'Inter', sans-serif;
+        font-size: 24px;
+        line-height: 32px;
+        font-weight: 500;
+        color: $color-black;
+        text-align: center;
+        letter-spacing: 0.16px;
+        max-width: 900px;
+        margin: 0 auto;
+
+        &-line {
+            display: block;
+            margin-bottom: 0;
+        }
+    }
+
+    &__ribbon-container {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+        z-index: 5;
+    }
+
+    &__ribbon {
+        display: flex;
+        gap: 20px;
+        width: max-content;
+        animation: scrollRibbon 20s linear infinite;
+        align-items: flex-end;
+    }
+
+    &__ribbon-item {
+        flex-shrink: 0;
+        width: 221.52px;
+        height: 357.1px;
+        overflow: hidden;
+        background: transparent;
+    }
+
+    &__ribbon-img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: bottom;
+        @include transition(transform, 0.6s);
+    }
+}
+
+@keyframes scrollRibbon {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}

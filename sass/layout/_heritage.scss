@@ -1,0 +1,175 @@
+@use '../abstracts' as *;
+
+.heritage {
+    position: relative;
+    background-color: $color-white;
+    overflow: hidden;
+    user-select: none;
+    padding-top: 100px;
+    padding-bottom: 60px;
+
+    &__header {
+        @include container;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    &__label {
+        display: inline-block;
+        font-family: 'Inter', sans-serif;
+        font-size: 12px;
+        color: $color-heritage-dark;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        border-bottom: 1px solid $color-heritage-dark;
+        padding-bottom: 12px;
+        margin-bottom: 60px;
+    }
+
+    &__heading {
+        font-family: $font-title;
+        font-size: 26.5px;
+        font-weight: normal;
+        line-height: 36px;
+        letter-spacing: 0.16px;
+        font-variation-settings: "wght" 312;
+        color: $color-black;
+        text-align: left;
+        align-self: flex-start;
+        width: 100%;
+        margin-bottom: -20px;
+    }
+
+    &__slider {
+        width: 100%;
+        height: 444px;
+        padding-bottom: 54px;
+        overflow: visible;
+        margin: -20px auto 0;
+        z-index: 1;
+    }
+
+    &__slider-wrapper {
+        align-items: center;
+    }
+
+    &__slide {
+        width: 200px;
+        height: 140px;
+        @include transition(all, 0.4s);
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        margin-top: auto;
+        margin-right: 20px !important;
+
+        &.swiper-slide-active {
+            width: 320px;
+            height: 220px;
+            z-index: 10;
+            opacity: 1;
+
+            .heritage__img {
+                transform: scale(1.05);
+            }
+
+            .heritage__year {
+                opacity: 1;
+                font-size: 28px;
+                top: -50px;
+            }
+
+            .heritage__badge {
+                opacity: 1;
+            }
+        }
+    }
+
+    &__year {
+        position: absolute;
+        top: -40px;
+        right: 0;
+        font-family: $font-title;
+        font-size: 20px;
+        color: $color-black;
+        opacity: 0.5;
+        @include transition(all, 0.3s);
+        z-index: 5;
+    }
+
+    &__img-container {
+        width: 100%;
+        height: 100%;
+        overflow: visible;
+        position: relative;
+    }
+
+    &__img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        @include transition(transform, 0.4s);
+    }
+
+    &__badge {
+        position: absolute;
+        top: 15px;
+        left: 15px;
+        background: rgba($color-black, 0.6);
+        color: $color-white;
+        padding: 6px 10px;
+        font-family: $font-primary;
+        font-size: 12px;
+        text-transform: uppercase;
+        opacity: 0;
+        @include transition(opacity, 0.3s);
+    }
+
+    &__pagination {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 30px;
+        overflow: hidden;
+        border-top: none;
+        display: block;
+        z-index: 2;
+    }
+
+    &__ruler-track {
+        display: flex;
+        align-items: flex-end;
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        height: 100%;
+        width: max-content;
+        pointer-events: none;
+        @include transition(transform, 0.4s);
+    }
+
+    &__tick {
+        width: 1px;
+        background-color: $color-dark-gray;
+        margin: 0 8px;
+        height: 10px;
+        flex-shrink: 0;
+        @include transition(all, 0.3s);
+
+        &--major {
+            height: 18px;
+            background-color: $color-dark-gray;
+            width: 1.5px;
+        }
+
+        &--active-major {
+            background-color: $color-black;
+            height: 25px;
+            width: 2px;
+        }
+    }
+}

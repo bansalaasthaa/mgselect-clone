@@ -1,0 +1,322 @@
+@use '../abstracts' as *;
+
+.showcase {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    background-color: $color-off-white;
+    @include transition(background-color, 1.0s, cubic-bezier(0.65, 0, 0.35, 1));
+
+    &--night-mode {
+        background-color: $color-night;
+
+        .showcase__bg-img--night {
+            opacity: 1;
+        }
+
+        .showcase__car-img--night {
+            opacity: 1;
+        }
+
+        .showcase__subtitle {
+            color: rgba($color-white, 0.8);
+        }
+
+        .showcase__download-link {
+            color: $color-white;
+        }
+
+        .showcase__theme-toggle {
+            background-color: rgba($color-white, 0.1);
+            border-color: rgba($color-white, 0.6);
+
+            &::after {
+                opacity: 0;
+                transform: scale(0.5);
+            }
+
+            .showcase__moon-icon {
+                opacity: 1;
+                transform: scale(1) rotate(0);
+            }
+        }
+    }
+
+    &__bg {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        background-color: $color-black; 
+    }
+
+    &__bg-img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        @include transition(opacity, 1.0s, cubic-bezier(0.65, 0, 0.35, 1));
+
+        &--day {
+            z-index: 1;
+            opacity: 1;
+        }
+
+        &--night {
+            z-index: 2;
+            opacity: 0;
+        }
+    }
+
+    &__carousel {
+        position: absolute;
+        inset: 0;
+        z-index: 5;
+    }
+
+    &__carousel-inner {
+        height: 100%;
+    }
+
+    &__carousel-item {
+        height: 100%;
+        width: 100%;
+    }
+
+    &__car-display {
+        position: absolute;
+        top: 45%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 100%;
+        max-width: 1400px;
+        z-index: 5;
+        text-align: center;
+        height: 500px; 
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &--switching {
+            opacity: 0;
+            transform: translate(-50%, -50%) scale(0.98);
+        }
+    }
+
+    &__car-img {
+        position: absolute;
+        width: 85%;
+        height: auto;
+        object-fit: contain;
+        filter: drop-shadow(0 20px 40px rgba($color-black, 0.15));
+        @include transition(opacity, 1.0s, cubic-bezier(0.65, 0, 0.35, 1));
+
+        &--night {
+            opacity: 0;
+        }
+    }
+
+    &__container {
+        position: absolute;
+        bottom: 13%;
+        left: 3.5%;
+        z-index: 10;
+        width: 100%;
+        max-width: 1000px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    &__content {
+        width: 100%;
+    }
+
+    &__title {
+        font-family: $font-title;
+        font-size: 50px;
+        line-height: 1.2;
+        color: $color-white;
+        margin-bottom: 10px;
+        font-variation-settings: "wght" 312;
+        text-transform: none;
+        letter-spacing: -0.01em;
+    }
+
+    &__subtitle {
+        font-family: 'Inter', sans-serif;
+        font-size: 18px;
+        color: $color-white;
+        margin-bottom: 35px;
+        font-weight: 300;
+        letter-spacing: 0.2px;
+        opacity: 0.9;
+    }
+
+    &__actions {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 40px;
+        margin-top: 20px;
+    }
+
+    &__button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        max-width: 390px;
+        padding: 12px 20px;
+        border: 1px solid $color-white;
+        color: $color-white;
+        text-transform: uppercase;
+        font-family: $font-primary;
+        font-size: 14px;
+        font-weight: 300;
+        letter-spacing: 1.5px;
+        background: transparent;
+        @include transition;
+
+        &:hover {
+            background: $color-white;
+            color: $color-black;
+
+            .showcase__button-icon {
+                stroke: $color-black;
+            }
+        }
+    }
+
+    &__button-text {
+        flex: 1;
+    }
+
+    &__button-icon {
+        width: 24px;
+        height: 24px;
+        stroke: $color-white;
+        stroke-width: 1.5;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        @include transition;
+    }
+
+    &__download-link {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-family: $font-primary;
+        font-size: 14px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        color: $color-white !important;
+        text-decoration: none;
+        font-weight: 500;
+        @include transition;
+
+        &:hover {
+            opacity: 0.7;
+        }
+    }
+
+    &__nav {
+        position: absolute;
+        top: 42%;
+        width: 100%;
+        transform: translateY(-50%);
+        display: flex;
+        justify-content: space-between;
+        padding: 0 3%;
+        z-index: 20;
+    }
+
+    &__nav-btn {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background: rgba($color-black, 0.2);
+        backdrop-filter: blur(5px);
+        border: 1px solid rgba($color-white, 0.2);
+        color: $color-white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        @include transition;
+
+        &:hover {
+            background: rgba($color-black, 0.4);
+            border-color: rgba($color-white, 0.4);
+        }
+    }
+
+    &__theme-toggle {
+        position: absolute;
+        bottom: 20px;
+        left: 3.5%;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        border: 1px solid rgba($color-white, 0.4);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 1000;
+        color: $color-white;
+        @include transition;
+
+        &::after {
+            content: '';
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            border: 1px solid rgba($color-white, 0.6);
+            opacity: 1;
+            transform: scale(1);
+            @include transition(all, 0.4s, cubic-bezier(0.4, 0, 0.2, 1));
+        }
+
+        &:hover {
+            border-color: rgba($color-white, 1);
+            background-color: rgba($color-white, 0.05);
+        }
+    }
+
+    &__moon-icon {
+        position: absolute;
+        opacity: 0;
+        transform: scale(0.5) rotate(-90deg);
+        @include transition(all, 0.4s, cubic-bezier(0.4, 0, 0.2, 1));
+    }
+
+    &__progress {
+        position: absolute;
+        bottom: 2.5rem;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 90%;
+        max-width: 600px;
+        height: 1px;
+        background: rgba($color-white, 0.3);
+        z-index: 25;
+    }
+
+    &__progress-fill {
+        position: absolute;
+        top: 50%;
+        left: 0;
+        height: 3px;
+        width: 50%;
+        background: $color-white;
+        transform: translateY(-50%);
+        @include transition(transform, 0.6s, cubic-bezier(0.23, 1, 0.32, 1));
+
+        &--m9-active {
+            transform: translate(100%, -50%);
+        }
+    }
+}

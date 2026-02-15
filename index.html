@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MG Select</title>
+    <meta name="description"
+        content="Experience the new era of luxury with MG Select. Explore premium vehicles like Cyberster and M9, crafted with heritage and innovation.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="icon" type="image/png" href="assets/images/mg-icon.png">
+</head>
+
+<body class="home-page">
+    <header class="header" id="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <img src="assets/images/logo.png" alt="MG SELECT" class="header__logo-img header__logo-img--black">
+                <img src="assets/images/mg-select-final-logo-light.webp" alt="MG SELECT"
+                    class="header__logo-img header__logo-img--white">
+            </div>
+            <div class="header__right">
+                <div class="header__menu-toggle" id="menu-toggle">
+                    <span class="header__menu-toggle-line"></span>
+                    <span class="header__menu-toggle-line"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero__video-container">
+            <video class="hero__video" autoplay playsinline loop muted id="hero-video">
+                <source
+                    src="https://mgmotor.scene7.com/is/content/mgmotor/MG%20Cyberster%20Coastal%20Film%20(Social%20Media)-0x720-3000k"
+                    type="video/mp4" />
+            </video>
+            <div class="hero__overlay"></div>
+        </div>
+        <div class="hero__content">
+            <h2 class="hero__title">All New MG Cyberster in Irises Cyan</h2>
+            <a href="#" class="hero__button">
+                <span class="hero__button-text">KNOW MORE</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    class="hero__button-icon">
+                    <path d="M7 17L17 7M17 7H7M17 7V17" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </a>
+        </div>
+
+        <div class="hero__controls">
+            <div class="hero__mute-btn" id="mute-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    class="hero__volume-icon">
+                    <path d="M11 5L6 9H2V15H6L11 19V5Z" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <path d="M23 9L17 15" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <path d="M17 9L23 15" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </div>
+        </div>
+
+    </section>
+
+    <div class="vertical-nav" id="vertical-nav">
+        <div class="vertical-nav__dot vertical-nav__dot--active" data-section="hero"></div>
+        <div class="vertical-nav__dot" data-section="showcase"></div>
+        <div class="vertical-nav__dot" data-section="welcome-select"></div>
+        <div class="vertical-nav__dot" data-section="dealers"></div>
+        <div class="vertical-nav__dot" data-section="heritage"></div>
+        <div class="vertical-nav__dot" data-section="footer"></div>
+    </div>
+
+    <section id="showcase" class="showcase">
+        <div class="showcase__bg">
+            <img src="assets/images/day-bg.webp" alt="Day Background" class="showcase__bg-img showcase__bg-img--day">
+            <img src="assets/images/night-bg.webp" alt="Night Background"
+                class="showcase__bg-img showcase__bg-img--night">
+        </div>
+
+        <div id="showcaseCarousel" class="carousel slide showcase__carousel" data-bs-ride="false"
+            data-bs-interval="false">
+            <div class="carousel-inner showcase__carousel-inner">
+
+                <div class="carousel-item active showcase__carousel-item" data-car="cyberster">
+                    <div class="showcase__car-display">
+                        <img src="assets/images/cyberster-day-full.webp" alt="MG Cyberster"
+                            class="showcase__car-img showcase__car-img--day">
+                        <img src="assets/images/cyberter-night-full.webp" alt="MG Cyberster"
+                            class="showcase__car-img showcase__car-img--night">
+                    </div>
+                </div>
+
+                <div class="carousel-item showcase__carousel-item" data-car="m9">
+                    <div class="showcase__car-display">
+                        <img src="assets/images/m9-day-full.webp" alt="MG M9"
+                            class="showcase__car-img showcase__car-img--day">
+                        <img src="assets/images/m9-night-full.webp" alt="MG M9"
+                            class="showcase__car-img showcase__car-img--night">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="showcase__container">
+            <div class="showcase__content">
+                <h2 class="showcase__title" id="car-title">MG Cyberster</h2>
+                <p class="showcase__subtitle" id="car-subtitle">Driven by vision, not convention.</p>
+                <div class="showcase__actions">
+                    <a href="#" class="showcase__button">
+                        <span class="showcase__button-text">EXPLORE NOW</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                            class="showcase__button-icon">
+                            <path d="M7 17L17 7M17 7H7M17 7V17" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                    <a href="#" class="showcase__download-link">DOWNLOAD BROCHURE <i
+                            class="fa-solid fa-download"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="showcase__nav">
+            <div class="showcase__nav-btn showcase__nav-btn--prev" data-bs-target="#showcaseCarousel"
+                data-bs-slide="prev"><i class="fa-solid fa-chevron-left"></i></div>
+            <div class="showcase__nav-btn showcase__nav-btn--next" data-bs-target="#showcaseCarousel"
+                data-bs-slide="next"><i class="fa-solid fa-chevron-right"></i></div>
+        </div>
+
+        <div class="showcase__progress">
+            <div class="showcase__progress-fill" id="progress-fill"></div>
+        </div>
+        <div class="showcase__theme-toggle" id="theme-toggle" title="Toggle Day/Night Mode">
+            <svg class="showcase__moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <section id="welcome-select" class="welcome">
+        <div class="welcome__header">
+            <h3 class="welcome__title">WELCOME TO</h3>
+            <div class="welcome__logo">
+                <img src="assets/images/mg-select-final-logo-dark.webp" alt="MG Select Logo" class="welcome__logo-img">
+            </div>
+        </div>
+
+        <div class="welcome__text-container" id="welcome-text-pin">
+            <div class="welcome__slide welcome__slide--1 welcome__slide--active">
+                <h2 class="welcome__heading">A New-Era of Luxury</h2>
+            </div>
+            <div class="welcome__slide welcome__slide--2">
+                <p class="welcome__text">
+                    <span class="welcome__text-line">A New language of luxury is unfolding.</span>
+                    <span class="welcome__text-line">A luxury that is no longer about possessions, but about creating
+                        memorable experiences.</span>
+                    <span class="welcome__text-line">Where sustainability and innovation, intertwine in perfect
+                        harmony.</span>
+                    <span class="welcome__text-line">Welcome to the world of new-age luxury.</span>
+                    <span class="welcome__text-line">Introducing, MG Select.</span>
+                </p>
+            </div>
+        </div>
+
+        <div class="welcome__ribbon-container">
+            <div class="welcome__ribbon">
+                <div class="welcome__ribbon-item"><img src="assets/images/9_16-9.webp" alt="Luxury 1"
+                        class="welcome__ribbon-img"></div>
+                <div class="welcome__ribbon-item"><img src="assets/images/8_4-3.webp" alt="Luxury 2"
+                        class="welcome__ribbon-img"></div>
+                <div class="welcome__ribbon-item"><img src="assets/images/7_16-9.webp" alt="Luxury 3"
+                        class="welcome__ribbon-img"></div>
+                <div class="welcome__ribbon-item"><img src="assets/images/6_4-3.webp" alt="Luxury 4"
+                        class="welcome__ribbon-img"></div>
+                <div class="welcome__ribbon-item"><img src="assets/images/3_16-9.webp" alt="Luxury 5"
+                        class="welcome__ribbon-img"></div>
+                <div class="welcome__ribbon-item"><img src="assets/images/4_4-3.webp" alt="Luxury 6"
+                        class="welcome__ribbon-img"></div>
+
+                <div class="welcome__ribbon-item"><img src="assets/images/9_16-9.webp" alt="Luxury 1"
+                        class="welcome__ribbon-img"></div>
+                <div class="welcome__ribbon-item"><img src="assets/images/8_4-3.webp" alt="Luxury 2"
+                        class="welcome__ribbon-img"></div>
+                <div class="welcome__ribbon-item"><img src="assets/images/7_16-9.webp" alt="Luxury 3"
+                        class="welcome__ribbon-img"></div>
+                <div class="welcome__ribbon-item"><img src="assets/images/6_4-3.webp" alt="Luxury 4"
+                        class="welcome__ribbon-img"></div>
+                <div class="welcome__ribbon-item"><img src="assets/images/3_16-9.webp" alt="Luxury 5"
+                        class="welcome__ribbon-img"></div>
+                <div class="welcome__ribbon-item"><img src="assets/images/4_4-3.webp" alt="Luxury 6"
+                        class="welcome__ribbon-img"></div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="dealers" class="dealers">
+        <div class="dealers__carousel-container">
+            <button class="dealers__nav-btn dealers__nav-btn--prev" type="button" data-bs-target="#dealerCarousel"
+                data-bs-slide="prev">
+                <i class="fa-solid fa-arrow-left-long"></i>
+            </button>
+
+            <div id="dealerCarousel" class="carousel slide dealers__carousel" data-bs-ride="carousel">
+                <div class="carousel-inner dealers__carousel-inner">
+                    <div class="carousel-item active dealers__carousel-item">
+                        <img src="assets/images/new-delhi-city-launch-1920-x-1080.webp"
+                            class="d-block w-100 dealers__carousel-img" alt="NEW DELHI EXPERIENCE CENTRE">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="assets/images/01-bengaluru-city-launch-1920-x-1080.webp"
+                            class="d-block w-100 dealers__carousel-img"
+                            alt="BANGALORE ELECTRONIC CITY EXPERIENCE CENTRE">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="assets/images/02-bengaluru-city-launch-1920-x-1080.webp"
+                            class="d-block w-100 dealers__carousel-img"
+                            alt="BANGALORE RICHMOND CIRCLE EXPERIENCE CENTRE">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="assets/images/hyderabad-city-launch-1920-x-1080.webp"
+                            class="d-block w-100 dealers__carousel-img" alt="HYDERABAD EXPERIENCE CENTRE">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="assets/images/chandigarh-city-launch-1920-x-1080.webp"
+                            class="d-block w-100 dealers__carousel-img" alt="CHANDIGARH EXPERIENCE CENTRE">
+                    </div>
+                    <div class="carousel-item dealers__carousel-item">
+                        <img src="assets/images/chennai-city-launch-1920-x-1080.webp"
+                            class="d-block w-100 dealers__carousel-img" alt="CHENNAI EXPERIENCE CENTRE">
+                    </div>
+                    <div class="carousel-item dealers__carousel-item">
+                        <img src="assets/images/gurugram-city-launch-1920-x-1080.webp"
+                            class="d-block w-100 dealers__carousel-img" alt="GURUGRAM EXPERIENCE CENTRE">
+                    </div>
+                    <div class="carousel-item dealers__carousel-item">
+                        <img src="assets/images/pune-city-launch-1920-x-1080.webp"
+                            class="d-block w-100 dealers__carousel-img" alt="PUNE EXPERIENCE CENTRE">
+                    </div>
+                    <div class="carousel-item dealers__carousel-item">
+                        <img src="assets/images/ahmedabad-city-launch-1920-x-1080.webp"
+                            class="d-block w-100 dealers__carousel-img" alt="AHMEDABAD EXPERIENCE CENTRE">
+                    </div>
+                    <div class="carousel-item dealers__carousel-item">
+                        <img src="assets/images/surat-city-launch-1920-x-1080.webp"
+                            class="d-block w-100 dealers__carousel-img" alt="SURAT EXPERIENCE CENTRE">
+                    </div>
+                    <div class="carousel-item dealers__carousel-item">
+                        <img src="assets/images/kolkata-city-launch-1920-x-1080.webp"
+                            class="d-block w-100 dealers__carousel-img" alt="KOLKATA EXPERIENCE CENTRE">
+                    </div>
+                    <div class="carousel-item dealers__carousel-item">
+                        <img src="assets/images/thane-city-launch-1920-x-1080.webp"
+                            class="d-block w-100 dealers__carousel-img" alt="THANE EXPERIENCE CENTRE">
+                    </div>
+                    <div class="carousel-item dealers__carousel-item">
+                        <img src="assets/images/kochi-city-launch-1920-x-1080.webp"
+                            class="d-block w-100 dealers__carousel-img" alt="KOCHI EXPERIENCE CENTRE">
+                    </div>
+                </div>
+            </div>
+
+            <button class="dealers__nav-btn dealers__nav-btn--next" type="button" data-bs-target="#dealerCarousel"
+                data-bs-slide="next">
+                <i class="fa-solid fa-arrow-right-long"></i>
+            </button>
+        </div>
+
+    </section>
+
+    <section id="heritage" class="heritage">
+        <div class="heritage__header">
+
+            <span class="heritage__label">OUR HERITAGE</span>
+            <h2 class="heritage__heading">A heritage written in motion.</h2>
+        </div>
+
+        <div class="swiper heritage__slider">
+            <div class="heritage__slider-wrapper swiper-wrapper">
+                <div class="heritage__slide swiper-slide">
+                    <div class="heritage__year">1924</div>
+                    <div class="heritage__img-container">
+                        <img src="assets/images/1924.webp" alt="1924" class="heritage__img">
+                        <div class="heritage__badge">+ A STAR IS BORN</div>
+                    </div>
+                </div>
+
+
+                <div class="heritage__slide swiper-slide">
+                    <div class="heritage__year">1930</div>
+                    <div class="heritage__img-container">
+                        <img src="assets/images/1930.webp" alt="1930" class="heritage__img">
+                        <div class="heritage__badge">+ THE BIRTH OF MG CAR CLUB</div>
+                    </div>
+                </div>
+
+
+                <div class="heritage__slide swiper-slide">
+                    <div class="heritage__year">1933</div>
+                    <div class="heritage__img-container">
+                        <img src="assets/images/1933-to-be-edited.webp" alt="1933" class="heritage__img">
+                        <div class="heritage__badge">+ IT'S A WINNER</div>
+                    </div>
+                </div>
+
+
+                <div class="heritage__slide swiper-slide">
+                    <div class="heritage__year">1945</div>
+                    <div class="heritage__img-container">
+                        <img src="assets/images/1945.webp" alt="1945" class="heritage__img">
+                        <div class="heritage__badge">+ POST-WAR RETURN</div>
+                    </div>
+                </div>
+
+
+                <div class="heritage__slide swiper-slide">
+                    <div class="heritage__year">1956</div>
+                    <div class="heritage__img-container">
+                        <img src="assets/images/1956.webp" alt="1956" class="heritage__img">
+                        <div class="heritage__badge">+ AN ALL-TIME CLASSIC</div>
+                    </div>
+                </div>
+
+
+                <div class="heritage__slide swiper-slide">
+                    <div class="heritage__year">1957</div>
+                    <div class="heritage__img-container">
+                        <img src="assets/images/1957.webp" alt="1957" class="heritage__img">
+                        <div class="heritage__badge">+ WORLD RECORD CONQUERED</div>
+                    </div>
+                </div>
+
+
+                <div class="heritage__slide swiper-slide">
+                    <div class="heritage__year">1959</div>
+                    <div class="heritage__img-container">
+                        <img src="assets/images/1959.webp" alt="1959" class="heritage__img">
+                        <div class="heritage__badge">+ MGA: MORE POWER, MORE GLORY</div>
+                    </div>
+                </div>
+
+
+                <div class="heritage__slide swiper-slide">
+                    <div class="heritage__year">1962</div>
+                    <div class="heritage__img-container">
+                        <img src="assets/images/1962.webp" alt="1962" class="heritage__img">
+                        <div class="heritage__badge">+ MGB: A SPORTS CAR ICON</div>
+                    </div>
+                </div>
+
+
+                <div class="heritage__slide swiper-slide">
+                    <div class="heritage__year">1973</div>
+                    <div class="heritage__img-container">
+                        <img src="assets/images/1973.webp" alt="1973" class="heritage__img">
+                        <div class="heritage__badge">+ V8 POWER</div>
+                    </div>
+                </div>
+
+
+                <div class="heritage__slide swiper-slide">
+                    <div class="heritage__year">1985</div>
+                    <div class="heritage__img-container">
+                        <img src="assets/images/1985.webp" alt="1985" class="heritage__img">
+                        <div class="heritage__badge">+ METRO 6R4 RALLY</div>
+                    </div>
+                </div>
+
+
+                <div class="heritage__slide swiper-slide">
+                    <div class="heritage__year">1995</div>
+                    <div class="heritage__img-container">
+                        <img src="assets/images/1995.webp" alt="1995" class="heritage__img">
+                        <div class="heritage__badge">+ THE MGF ROADSTER</div>
+                    </div>
+                </div>
+
+
+                <div class="heritage__slide swiper-slide">
+                    <div class="heritage__year">2000</div>
+                    <div class="heritage__img-container">
+                        <img src="assets/images/2000.webp" alt="2000" class="heritage__img">
+                        <div class="heritage__badge">+ NEW MILLENNIUM</div>
+                    </div>
+                </div>
+
+
+                <div class="heritage__slide swiper-slide">
+                    <div class="heritage__year">2012</div>
+                    <div class="heritage__img-container">
+                        <img src="assets/images/2012.webp" alt="2012" class="heritage__img">
+                        <div class="heritage__badge">+ RETURNING TO THE TRACK</div>
+                    </div>
+                </div>
+
+
+                <div class="heritage__slide swiper-slide">
+                    <div class="heritage__year">2018</div>
+                    <div class="heritage__img-container">
+                        <img src="assets/images/2018.webp" alt="2018" class="heritage__img">
+                        <div class="heritage__badge">+ MG IN INDIA</div>
+                    </div>
+                </div>
+
+
+                <div class="heritage__slide swiper-slide">
+                    <div class="heritage__year">2025</div>
+                    <div class="heritage__img-container">
+                        <img src="assets/images/cyberster-2025.webp" alt="Cyberster" class="heritage__img">
+                        <div class="heritage__badge">+ Racing In - The MG Cyberster</div>
+                    </div>
+                </div>
+
+
+                <div class="heritage__slide swiper-slide">
+                    <div class="heritage__year">2025</div>
+                    <div class="heritage__img-container">
+                        <img src="assets/images/m9-2025-1.webp" alt="M9" class="heritage__img">
+                        <div class="heritage__badge">+ Unveiling the MG M9</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="heritage__pagination d-block bottom-0 swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal"
+            id="heritage-ruler">
+            <div class="heritage__ruler-track" id="ruler-track">
+            </div>
+        </div>
+
+    </section>
+
+    <div class="menu-overlay" id="menu-overlay">
+        <div class="menu-overlay__card">
+            <div class="menu-overlay__top-bar">
+                <div class="menu-overlay__logo-center">
+                    <img src="assets/images/logo.png" alt="MG SELECT" class="menu-overlay__logo-img">
+                </div>
+                <div class="menu-overlay__top-right">
+                    <a href="#" class="menu-overlay__showroom-locator">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <span>SHOWROOM LOCATOR</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="menu-overlay__nav-tabs">
+                <button class="menu-overlay__nav-tab menu-overlay__nav-tab--active" data-tab="ride">Select Your
+                    Ride</button>
+                <button class="menu-overlay__nav-tab" data-tab="services">MG Services</button>
+            </div>
+
+            <div class="menu-overlay__main-content menu-overlay__main-content--active" id="tab-ride">
+                <div class="menu-overlay__ride-grid">
+                    <div class="menu-overlay__car-sidebar">
+                        <div class="menu-overlay__car-option menu-overlay__car-option--active" data-car="cyberster">
+                            <div class="menu-overlay__car-option-info">
+                                <h3 class="menu-overlay__car-name">CYBERSTER</h3>
+                                <p class="menu-overlay__car-price">Ex-showroom price: ₹ 74,99,000</p>
+                            </div>
+                        </div>
+                        <div class="menu-overlay__car-option" data-car="m9">
+                            <div class="menu-overlay__car-option-info">
+                                <h3 class="menu-overlay__car-name">M9</h3>
+                                <p class="menu-overlay__car-price">Ex-showroom price: ₹ 70,90,000</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-overlay__car-preview menu-overlay__car-preview--active" id="details-cyberster">
+                        <div class="menu-overlay__preview-text">
+                            <h2 class="menu-overlay__preview-title">CYBERSTER</h2>
+                            <p class="menu-overlay__preview-desc">Meet the boldest expressions of MG innovation.</p>
+
+                            <div class="menu-overlay__preview-actions">
+                                <a href="#" class="menu-overlay__btn-primary">
+                                    <span>EXPLORE</span>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <line x1="7" y1="17" x2="17" y2="7"></line>
+                                        <polyline points="7 7 17 7 17 17"></polyline>
+                                    </svg>
+                                </a>
+                                <div class="menu-overlay__secondary-links">
+                                    <a href="#" class="menu-overlay__sec-link">E-BOOK <svg width="18" height="18"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                                            <polyline points="7 7 17 7 17 17"></polyline>
+                                        </svg></a>
+                                    <a href="#" class="menu-overlay__sec-link">BOOK TEST DRIVE <svg width="18"
+                                            height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                                            <polyline points="7 7 17 7 17 17"></polyline>
+                                        </svg></a>
+                                    <a href="#" class="menu-overlay__sec-link">REQUEST CALLBACK <svg width="18"
+                                            height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                                            <polyline points="7 7 17 7 17 17"></polyline>
+                                        </svg></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-overlay__preview-image">
+                            <img src="assets/images/cybie-header.webp" alt="Cyberster"
+                                class="menu-overlay__preview-img">
+                        </div>
+                    </div>
+
+                    <div class="menu-overlay__car-preview" id="details-m9">
+                        <div class="menu-overlay__preview-text">
+                            <h2 class="menu-overlay__preview-title">M9</h2>
+                            <p class="menu-overlay__preview-desc">Experience the ultimate in luxury and space.</p>
+
+                            <div class="menu-overlay__preview-actions">
+                                <a href="#" class="menu-overlay__btn-primary">
+                                    <span>EXPLORE</span>
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <line x1="7" y1="17" x2="17" y2="7"></line>
+                                        <polyline points="7 7 17 7 17 17"></polyline>
+                                    </svg>
+                                </a>
+                                <div class="menu-overlay__secondary-links">
+                                    <a href="#" class="menu-overlay__sec-link">E-BOOK <svg width="18" height="18"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                                            <polyline points="7 7 17 7 17 17"></polyline>
+                                        </svg></a>
+                                    <a href="#" class="menu-overlay__sec-link">BOOK TEST DRIVE <svg width="18"
+                                            height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                                            <polyline points="7 7 17 7 17 17"></polyline>
+                                        </svg></a>
+                                    <a href="#" class="menu-overlay__sec-link">REQUEST CALLBACK <svg width="18"
+                                            height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                                            <polyline points="7 7 17 7 17 17"></polyline>
+                                        </svg></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-overlay__preview-image">
+                            <img src="assets/images/m9-burger-menu.webp" alt="M9" class="menu-overlay__preview-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+    <footer class="footer" id="footer">
+        <div class="footer__container">
+            <div class="footer__top">
+                <div class="footer__logo">
+                    <img src="assets/images/logo.png" alt="MG Select" class="footer__logo-img">
+                </div>
+                <div class="footer__newsletter">
+                    <h3 class="footer__newsletter-title">Subscribe to our newsletter</h3>
+                    <form class="footer__form">
+                        <div class="footer__input-group">
+                            <input type="email" placeholder="Enter email" class="footer__input">
+                            <button type="submit" class="footer__button">SIGN UP <svg width="14" height="14"
+                                    viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"
+                                    class="footer__button-icon">
+                                    <path d="M1 13L13 1M13 1H5M13 1V9" stroke="currentColor" stroke-width="1.2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg></button>
+                        </div>
+                        <div class="footer__checkbox-group">
+                            <input type="checkbox" id="privacy-agree" class="footer__checkbox">
+                            <label for="privacy-agree" class="footer__label">I agree to the <a href="#"
+                                    class="footer__label-link">privacy policy.</a></label>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer__middle">
+                <div class="footer__column">
+                    <h4 class="footer__column-title">Cyberster</h4>
+                    <ul class="footer__list">
+                        <li class="footer__list-item"><a href="#" class="footer__link">E-BOOK</a></li>
+                        <li class="footer__list-item"><a href="#" class="footer__link">Test Drive</a></li>
+                        <li class="footer__list-item"><a href="#" class="footer__link">Register Interest</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h4 class="footer__column-title">M9</h4>
+                    <ul class="footer__list">
+                        <li class="footer__list-item"><a href="#" class="footer__link">E-BOOK</a></li>
+                        <li class="footer__list-item"><a href="#" class="footer__link">Test Drive</a></li>
+                        <li class="footer__list-item"><a href="#" class="footer__link">Register Interest</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h4 class="footer__column-title">Network</h4>
+                    <ul class="footer__list">
+                        <li class="footer__list-item"><a href="#" class="footer__link">Showroom Locator</a></li>
+                        <li class="footer__list-item"><a href="#" class="footer__link">Service Center Locator</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h4 class="footer__column-title">Contact Us</h4>
+                    <p class="footer__text">Call Us at: <a href="tel:18005700000" class="footer__link">18005700000</a>
+                    </p>
+                    <p class="footer__text">Mail Us at: <a href="mailto:MGSelect@mgmotor.co.in"
+                            class="footer__link">MGSelect@mgmotor.co.in</a></p>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <div class="footer__bottom-left">
+                    <span class="footer__copyright">@2026 | MG SELECT</span>
+                    <a href="#" class="footer__bottom-link">Privacy Policy</a>
+                    <a href="#" class="footer__bottom-link">Terms of Service</a>
+                    <a href="#" class="footer__bottom-link">Referral Program</a>
+                </div>
+                <div class="footer__bottom-right">
+                    <a href="#" class="footer__social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="footer__social-link"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="footer__social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

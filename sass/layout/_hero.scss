@@ -1,0 +1,127 @@
+@use '../abstracts' as *;
+
+.hero {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    background-color: $color-black;
+
+    &__video-container {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+    }
+
+    &__video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    &__overlay {
+        position: absolute;
+        inset: 0;
+        background: rgba($color-black, 0.2);
+        z-index: 2;
+    }
+
+    &__content {
+        position: absolute;
+        top: 445px;
+        left: 5.5%;
+        bottom: 45px;
+        width: 89%;
+        max-width: 780px;
+        z-index: 100;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 28px;
+    }
+
+    &__title {
+        color: $color-white;
+        font-family: $font-title;
+        font-size: 30px;
+        font-weight: 400;
+        line-height: 2rem;
+        font-variation-settings: "wght" 312;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    &__button {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        max-width: 390px;
+        padding: 12px 20px;
+        border: 1px solid $color-white;
+        background: transparent;
+        color: $color-white;
+        font-family: $font-primary;
+        font-size: 14px;
+        font-weight: 300;
+        text-transform: uppercase;
+        letter-spacing: 0.16px;
+        @include transition;
+
+        &:hover {
+            background: rgba($color-white, 0.1);
+        }
+    }
+
+    &__button-text {
+        flex: 1;
+    }
+
+    &__button-icon {
+        width: 24px;
+        height: 24px;
+        stroke: $color-white;
+        stroke-width: 1.5;
+        fill: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    &__controls {
+        position: absolute;
+        bottom: 25px;
+        left: 25px;
+        z-index: 2;
+        gap: 15px;
+        display: flex;
+    }
+
+    &__mute-btn {
+        width: 34px;
+        height: 34px;
+        position: relative;
+        cursor: pointer;
+        color: $color-white;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        @include transition;
+
+        &:hover {
+            opacity: 0.8;
+        }
+    }
+
+    &__volume-icon {
+        width: 24px;
+        height: 24px;
+        stroke: $color-white;
+        stroke-width: 1.5;
+    }
+}

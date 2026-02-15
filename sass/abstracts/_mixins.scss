@@ -1,0 +1,29 @@
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin flex-between($align: center) {
+    display: flex;
+    justify-content: space-between;
+    align-items: $align;
+}
+
+@mixin transition($property: all, $duration: 0.4s, $ease: cubic-bezier(0.25, 0.46, 0.45, 0.94)) {
+    transition: $property $duration $ease;
+}
+
+
+@mixin glassmorphism($bg: rgba($color-black, 0.8), $blur: 10px) {
+    background: $bg;
+    backdrop-filter: blur($blur);
+    -webkit-backdrop-filter: blur($blur);
+}
+
+@mixin container($max-width: 1440px, $padding: 5%) {
+    width: 100%;
+    max-width: $max-width;
+    margin: 0 auto;
+    padding: 0 $padding;
+}

@@ -1,0 +1,201 @@
+@use '../abstracts' as *;
+
+.footer {
+    background-color: $color-bg-dark;
+    color: $color-white;
+    padding: 60px 0 30px;
+    font-family: $font-primary;
+
+    &__container {
+        @include container;
+    }
+
+    &__top {
+        @include flex-between(flex-start);
+        flex-wrap: wrap;
+        gap: 40px;
+        margin-bottom: 50px;
+    }
+
+    &__logo {
+        width: 180px;
+
+        &-img {
+            width: 100%;
+            filter: invert(1);
+        }
+    }
+
+    &__newsletter {
+        width: 100%;
+        max-width: 450px;
+
+        &-title {
+            font-family: "Sequel", "Outfit", sans-serif;
+            font-size: 20px;
+            font-weight: normal;
+            margin-bottom: 30px;
+            color: $color-text-muted;
+            letter-spacing: -0.5px;
+        }
+    }
+
+    &__input-group {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    &__input {
+        flex: 1;
+        background: $color-input-bg;
+        border: none;
+        padding: 15px 20px;
+        color: $color-white;
+        font-family: "Roboto", "Inter", sans-serif;
+        font-size: 14px;
+        outline: none;
+
+        &::placeholder {
+            color: $color-medium-gray;
+        }
+    }
+
+    &__button {
+        background: transparent;
+        border: 0.5px solid $color-medium-gray;
+        color: $color-white;
+        padding: 15px 30px;
+        font-family: "Roboto", "Inter", sans-serif;
+        font-size: 13px;
+        font-weight: 500;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        @include transition(all, 0.3s);
+
+        &:hover {
+            border-color: $color-white;
+        }
+
+        &-icon {
+            font-size: 12px;
+        }
+    }
+
+    &__checkbox-group {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    &__checkbox {
+        accent-color: $color-white;
+    }
+
+    &__label {
+        font-size: 14px;
+        font-family: "Inter", sans-serif;
+        color: $color-light-gray;
+
+        &-link {
+            color: $color-light-gray;
+            text-decoration: underline;
+        }
+    }
+
+    &__middle {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 40px;
+        padding-bottom: 40px;
+        border-bottom: 1px solid $color-dark-gray;
+        margin-bottom: 30px;
+    }
+
+    &__column {
+        &-title {
+            font-family: "Inter", sans-serif;
+            font-size: 18px;
+            font-weight: normal;
+            margin-bottom: 30px;
+            color: $color-light-gray;
+        }
+    }
+
+    &__list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+
+        &-item {
+            margin-bottom: 15px;
+        }
+    }
+
+    &__link {
+        color: $color-medium-gray;
+        font-size: 14px;
+        letter-spacing: 1px;
+        text-decoration: none;
+        transition: color 0.3s ease;
+
+        &:hover {
+            color: $color-white;
+        }
+    }
+
+    &__text {
+        color: $color-medium-gray;
+        font-size: 14px;
+        line-height: 1.8;
+        margin-bottom: 10px;
+        font-family: "Roboto", sans-serif;
+
+
+    }
+
+    &__bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        &-left {
+            display: flex;
+            gap: 30px;
+            font-family: "Roboto", sans-serif;
+            font-size: 14px;
+            color: $color-text-dark;
+        }
+
+        &-right {
+            display: flex;
+            gap: 20px;
+        }
+    }
+
+    &__copyright {
+        margin-right: 10px;
+    }
+
+    &__bottom-link {
+        color: $color-text-dark;
+        text-decoration: none;
+        @include transition(color, 0.3s);
+
+        &:hover {
+            color: $color-text-light;
+        }
+    }
+
+    &__social-link {
+        color: $color-light-gray;
+        font-size: 18px;
+        @include transition(color, 0.3s);
+
+        &:hover {
+            color: $color-white;
+        }
+    }
+}
